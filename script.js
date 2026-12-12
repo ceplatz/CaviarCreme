@@ -43,10 +43,10 @@
 
   // mood shots, building rhythm: [file, aspect ratio, hold ms, dark gap ms]
   const shots = [
-    ['07-mood-lips-over-tub',   1,        1150, 520],
-    ['06-mood-couple-spoon',    1312/1199,    950, 400],
-    ['05-mood-lips-tongue-emblem',1672/941,800, 300],   // about to taste it
-    ['04-mood-lips-gold-spoon', 1672/551,  650, 220],   // gold on the lip
+    ['07-mood-lips-over-tub',     1,           1150, 520],   // the tease
+    ['05-mood-lips-tongue-emblem',1672/941,     950, 400],   // anticipation
+    ['06-mood-couple-spoon',      1312/1199,    800, 300],   // the offering
+    ['04-mood-lips-gold-spoon',   1672/551,     650, 220],   // the taste, gold on the lip
   ];
 
   let cancelled = false;
