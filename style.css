@@ -109,3 +109,5 @@ footer p{margin-top:22px;font:300 11px var(--sans);letter-spacing:.25em;text-tra
 
 #formMsg{text-align:center;font-style:italic;color:var(--gold-hi);min-height:1.4em}
 form.sent label{display:none}
+
+.pair img.couple{object-position:62% 40%}

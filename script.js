@@ -45,8 +45,8 @@
   const shots = [
     ['07-mood-lips-over-tub',   1,        1150, 520],
     ['06-mood-couple-spoon',    1312/1199,    950, 400],
-    ['04-mood-lips-gold-spoon', 1672/551,  800, 300],
-    ['05-mood-lips-tongue-emblem',1672/941,650, 220],
+    ['05-mood-lips-tongue-emblem',1672/941,800, 300],   // about to taste it
+    ['04-mood-lips-gold-spoon', 1672/551,  650, 220],   // gold on the lip
   ];
 
   let cancelled = false;
