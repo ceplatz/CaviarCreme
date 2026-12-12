@@ -103,3 +103,6 @@ footer p{margin-top:22px;font:300 11px var(--sans);letter-spacing:.25em;text-tra
 .menu{display:grid;grid-template-columns:repeat(5,1fr);gap:28px 22px;margin-top:clamp(26px,3.5vw,40px);text-align:center}
 @media (max-width:980px){.menu{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:760px){.inside{grid-template-columns:1fr 1fr}.inside>div:first-child{grid-column:1/-1}.menu{grid-template-columns:1fr 1fr}.menu>div:last-child{grid-column:1/-1}}
+
+/* bar-less A (Λ) as in the logo: the font's V turned upside down */
+.wordmark .lam{display:inline-block;font-weight:inherit;letter-spacing:0;text-indent:0;margin-right:var(--ls);transform:translateY(var(--ly,-.1em)) rotate(180deg)}
