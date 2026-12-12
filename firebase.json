@@ -1,11 +1,33 @@
 {
   "hosting": {
+    "site": "caviarcreme",
     "public": ".",
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "README.md"],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "README.md"
+    ],
     "cleanUrls": true,
     "headers": [
-      {"source": "**/*.@(webp|jpg|png|svg|woff2)", "headers": [{"key": "Cache-Control", "value": "public,max-age=31536000,immutable"}]},
-      {"source": "**/*.@(css|js)", "headers": [{"key": "Cache-Control", "value": "public,max-age=3600"}]}
+      {
+        "source": "**/*.@(webp|jpg|png|svg|woff2)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=31536000,immutable"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(css|js)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=3600"
+          }
+        ]
+      }
     ]
   }
 }
