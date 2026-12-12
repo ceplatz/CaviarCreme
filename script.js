@@ -9,12 +9,14 @@
   }), { threshold: .15 }) : null;
   d.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
 
-  // collection carousel
-  const car = d.getElementById('carousel');
-  if (car) d.querySelectorAll('.car-btn').forEach(b => b.addEventListener('click', () => {
-    const step = car.querySelector('figure').getBoundingClientRect().width + 18;
-    car.scrollBy({ left: (b.classList.contains('next') ? 1 : -1) * step, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-  }));
+  // carousels
+  d.querySelectorAll('.car-wrap').forEach(w => {
+    const car = w.querySelector('.carousel');
+    w.querySelectorAll('.car-btn').forEach(b => b.addEventListener('click', () => {
+      const step = car.querySelector('figure').getBoundingClientRect().width + 18;
+      car.scrollBy({ left: (b.classList.contains('next') ? 1 : -1) * step, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }));
+  });
 
   // enquiry form -> Formspree (paste your form's endpoint below)
   const FORM_ENDPOINT = 'https://formspree.io/f/REPLACE_WITH_FORM_ID';
