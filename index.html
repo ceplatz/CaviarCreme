@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23d8b878'%3EC%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <link rel="preload" as="image" href="img/01-hero-tub-on-silk.webp">
 <noscript><style>#intro{display:none}body{overflow:auto!important}</style></noscript>
 </head>
@@ -45,7 +45,7 @@
 
   <section id="box" class="box wrap">
     <p class="eyebrow">The Box</p>
-    <h2>Four vessels. One decision: <em>who gets the spoons.</em></h2>
+    <h2>Four Vessels. One Decision: <em>Who gets the spoons.</em></h2>
     <figure class="open reveal">
       <picture>
         <source media="(max-width:700px)" srcset="img/02-box-open-4-flavors-sm.webp">
@@ -96,7 +96,10 @@
       <label><span>Name</span><input name="name" required autocomplete="name"></label>
       <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
       <label><span>Message <em>(optional)</em></span><textarea name="message" rows="3"></textarea></label>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <input type="hidden" name="_subject" value="Caviar Crème: new enquiry">
       <button type="submit">Enquire</button>
+      <p id="formMsg" role="status" aria-live="polite"></p>
     </form>
   </section>
 
@@ -107,6 +110,6 @@
   </footer>
 </main>
 
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>

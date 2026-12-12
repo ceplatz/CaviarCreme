@@ -106,3 +106,6 @@ footer p{margin-top:22px;font:300 11px var(--sans);letter-spacing:.25em;text-tra
 
 /* bar-less A (Λ) as in the logo: the font's V turned upside down */
 .wordmark .lam{display:inline-block;font-weight:inherit;letter-spacing:0;text-indent:0;margin-right:var(--ls);transform:translateY(var(--ly,-.1em)) rotate(180deg)}
+
+#formMsg{text-align:center;font-style:italic;color:var(--gold-hi);min-height:1.4em}
+form.sent label{display:none}

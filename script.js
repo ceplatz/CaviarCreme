@@ -9,12 +9,29 @@
   }), { threshold: .15 }) : null;
   d.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
 
-  // mailto form -> friendlier body
-  d.getElementById('form').addEventListener('submit', e => {
+  // enquiry form -> Formspree (paste your form's endpoint below)
+  const FORM_ENDPOINT = 'https://formspree.io/f/REPLACE_WITH_FORM_ID';
+  const FALLBACK_EMAIL = 'hello@caviarcreme.example';
+  const form = d.getElementById('form'), msg = d.getElementById('formMsg');
+  form.addEventListener('submit', async e => {
     e.preventDefault();
-    const f = e.target, v = n => f.elements[n].value.trim();
-    const body = `Name: ${v('name')}\nEmail: ${v('email')}\n\n${v('message')}`;
-    location.href = 'mailto:hello@caviarcreme.example?subject=' + encodeURIComponent('Enquiry — Caviar Crème') + '&body=' + encodeURIComponent(body);
+    const btn = form.querySelector('button[type=submit]'), v = n => form.elements[n].value.trim();
+    if (FORM_ENDPOINT.includes('REPLACE_WITH')) {          // not connected yet: open the mail app instead
+      location.href = 'mailto:' + FALLBACK_EMAIL + '?subject=' + encodeURIComponent('Enquiry — Caviar Crème') +
+        '&body=' + encodeURIComponent(`Name: ${v('name')}\nEmail: ${v('email')}\n\n${v('message')}`);
+      return;
+    }
+    btn.disabled = true; const label = btn.textContent; btn.textContent = 'Sending…'; msg.textContent = '';
+    try {
+      const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      form.reset(); form.classList.add('sent');
+      msg.textContent = 'Thank you. Your enquiry has reached us, and we will be in touch.';
+      btn.hidden = true;
+    } catch (_) {
+      msg.textContent = 'Something went wrong. Please try again, or write to us directly.';
+      btn.disabled = false; btn.textContent = label;
+    }
   });
 
   // ---------- spotlight reveal ----------
