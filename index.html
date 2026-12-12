@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caviar Crème — Desire is best served cold.</title>
+<meta name="description" content="Caviar Crème. Ultra-luxury Italian ice cream, presented in a box. By invitation.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Caviar Crème — Desire is best served cold.">
+<meta property="og:description" content="Ultra-luxury Italian ice cream. By invitation.">
+<meta property="og:image" content="img/01-hero-tub-on-silk.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="img/01-hero-tub-on-silk.webp">
+<noscript><style>#intro{display:none}body{overflow:auto!important}</style></noscript>
+</head>
+<body class="locked">
+
+<!-- ============ INTRO: the spotlight reveal ============ -->
+<div id="intro" aria-hidden="true">
+  <div id="stage"></div>
+  <div id="pool"><div class="wordmark xl" id="introLogo"><span class="w1">CAVIAR</span><span class="w2">CRÈME</span><i class="tri"></i></div></div>
+  <div class="grain"></div>
+  <button id="skip" type="button">Skip</button>
+</div>
+
+<!-- ============ PAGE ============ -->
+<main id="page">
+
+  <section class="hero">
+    <picture>
+      <source media="(max-width:700px)" srcset="img/01-hero-tub-on-silk-sm.webp">
+      <img src="img/01-hero-tub-on-silk.webp" alt="A matte black Caviar Crème tub on black silk, lit by a single spotlight" fetchpriority="high">
+    </picture>
+    <div class="hero-shade"></div>
+    <header class="top"><div class="wordmark sm"><span class="w1">CAVIAR</span><span class="w2">CRÈME</span><i class="tri"></i></div></header>
+    <div class="hero-copy">
+      <h1>Desire is best served cold.</h1>
+      <p class="lede">Italian ice cream, made for the few. Gold leaf, mother‑of‑pearl, and no apologies.</p>
+    </div>
+    <a class="cue" href="#box" aria-label="Scroll"><span></span></a>
+  </section>
+
+  <section id="box" class="box wrap">
+    <p class="eyebrow">The Box</p>
+    <h2>Four tubs. One decision: <em>who gets the spoon.</em></h2>
+    <figure class="open reveal">
+      <picture>
+        <source media="(max-width:700px)" srcset="img/02-box-open-4-flavors-sm.webp">
+        <img src="img/02-box-open-4-flavors.webp" alt="The open presentation box: four tubs, four toppings, four mother-of-pearl spoons, four mini cones" loading="lazy" width="1536" height="1024">
+      </picture>
+    </figure>
+
+    <div class="inside">
+      <div class="reveal"><h3>Four flavours</h3><p>Extra Dark<br>Pistacchio<br>Vanilla Bourbon<br>Dulce de Leche</p></div>
+      <div class="reveal"><h3>Four toppings</h3><p>Crushed pistachio<br>Gold flakes<br>Two sauces</p></div>
+      <div class="reveal"><h3>Four spoons</h3><p>Mother‑of‑pearl.<br>Cold, smooth, unhurried.</p></div>
+      <div class="reveal"><h3>Four cones</h3><p>Mini, golden, hand‑rolled for the finish.</p></div>
+    </div>
+  </section>
+
+  <section class="mood" aria-label="Mood">
+    <picture>
+      <source media="(max-width:700px)" srcset="img/04-mood-lips-gold-spoon-sm.webp">
+      <img src="img/04-mood-lips-gold-spoon.webp" alt="" loading="lazy" width="1672" height="551">
+    </picture>
+  </section>
+
+  <section class="share wrap">
+    <p class="quote reveal">Some pleasures are meant for sharing.<br><em>Others are not.</em></p>
+    <div class="pair">
+      <img class="reveal" src="img/03-product-tub-pistachio.webp" alt="Pistacchio ice cream with gold leaf on a mother-of-pearl spoon" loading="lazy" width="1254" height="1254">
+      <img class="reveal" src="img/05-mood-lips-tongue-emblem.webp" alt="" loading="lazy" width="1672" height="941">
+    </div>
+  </section>
+
+  <section id="enquire" class="enquire wrap">
+    <p class="eyebrow">By invitation</p>
+    <h2>Price by request.</h2>
+    <p class="small">Each box is made in small numbers. Tell us where to find you, and we will be in touch.</p>
+    <form id="form" action="mailto:hello@caviarcreme.example" method="post" enctype="text/plain">
+      <label><span>Name</span><input name="name" required autocomplete="name"></label>
+      <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+      <label><span>Message <em>(optional)</em></span><textarea name="message" rows="3"></textarea></label>
+      <button type="submit">Enquire</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="wordmark sm"><span class="w1">CAVIAR</span><span class="w2">CRÈME</span><i class="tri"></i></div>
+    <p>© <span id="yr">2026</span> Caviar Crème · Made in Italy</p>
+    <!-- Optional: <p class="viridian">Empowered by Viridian</p> (Charles's call) -->
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
