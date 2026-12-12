@@ -44,7 +44,7 @@
   // mood shots, building rhythm: [file, aspect ratio, hold ms, dark gap ms]
   const shots = [
     ['07-mood-lips-over-tub',   1,        1150, 520],
-    ['06-mood-pistachio-jewels',1,         950, 400],
+    ['06-mood-couple-spoon',    1312/1199,    950, 400],
     ['04-mood-lips-gold-spoon', 1672/551,  800, 300],
     ['05-mood-lips-tongue-emblem',1672/941,650, 220],
   ];
