@@ -19,7 +19,7 @@
   });
 
   // enquiry form -> Formspree (paste your form's endpoint below)
-  const FORM_ENDPOINT = 'https://formspree.io/f/REPLACE_WITH_FORM_ID';
+  const FORM_ENDPOINT = 'https://formspree.io/f/mrpklweq';
   const FALLBACK_EMAIL = 'hello@caviarcreme.example';
   const form = d.getElementById('form'), msg = d.getElementById('formMsg');
   form.addEventListener('submit', async e => {
